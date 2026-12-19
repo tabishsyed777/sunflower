@@ -58,6 +58,34 @@ For more information on installing Node.js and npm, visit [Node.js](https://node
 If you have any questions or encounter issues, feel free to reach out to me on Instagram [yeowdoingood](https://www.instagram.com/yeowdoingood/).
     Feel free to copy and paste this into your [README file](README.md)!
 
+---
 
+## Project Overview
 
-   
+| Attribute | Details |
+| --- | --- |
+| **Repository** | `sunflower` |
+| **Status** | Active repository |
+| **Files (tracked scope)** | 7 |
+| **Primary Languages** | HTML (1), JavaScript (1), SCSS (1), CSS (1) |
+| **Tests** | None detected |
+| **CI / Workflows** | Not configured |
+| **License** | Not specified |
+
+## Repository Structure
+
+| Path | Type | Files | Purpose |
+| --- | --- | ---: | --- |
+| `.gitignore` | File | 1 | Git ignore rules |
+| `index.html` | File | 1 | Web application entry page |
+| `README.md` | File | 1 | Project documentation |
+| `script.js` | File | 1 | JavaScript module |
+| `style.css` | File | 1 | Stylesheet |
+| `style.css.map` | File | 1 | Project file |
+| `style.scss` | File | 1 | Stylesheet |
+
+## Quick Reference Commands
+
+| Task | Command |
+| --- | --- |
+| **Local preview** | `python3 -m http.server 8000` |
